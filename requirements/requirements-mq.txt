@@ -4,5 +4,5 @@
 # 启用：BIODATA_SESSION_STORE=redis / BIODATA_JOB_BACKEND=rq（另需 Redis 服务，
 # 见 deploy/web/docker-compose.mq.example.yml 与 deploy/web/README.md §10）。
 # 安装：pip install -r requirements/requirements-mq.txt
-redis>=8.1.0
-rq>=2.12.0
+redis>=8.2.0
+rq>=3.0.0
